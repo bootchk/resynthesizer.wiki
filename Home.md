@@ -1,1 +1,3 @@
-Welcome to the resynthesizer wiki!
+This wiki will include topics for:
+* users
+* developers
