@@ -2,6 +2,12 @@ This documents a feature in the repository branch "falseColorMatch."
 Most users will have little practical use for this feature.
 Some developers may find a use for this feature in a sequence of image processing steps.
 
+(The branch also contains, a Python language replacement plugin for the C language plugin resynthesizer-gui.
+That replacement is straightforward and poses little risk.
+The replacement is forward-looking by reducing a dependence on an old GTK library.
+The feature for false color match changes the core engine so little that the risk is very low.
+The branch is expected to be merged into the master branch.)
+
 ### What it does
 
 For each pixel, it returns a vector in the coordinate space of the source image, instead of a vector in color space.
