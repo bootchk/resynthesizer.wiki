@@ -1,6 +1,6 @@
 
 
-The suite of GIMP plugins do seemingly unrelated things.
+The suite of plugins do seemingly unrelated things.
 
 The suite provides these menu items in the GIMP menus:
 
