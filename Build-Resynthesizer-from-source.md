@@ -23,6 +23,8 @@ That installs to the shared Gimp directories.  Except on Ubuntu, it installs to 
 
 There are no instructions here, nor build scripts in the repository, to build for Windows or Mac OSX.
 
+(The meson build system in the "deprecations" branch may be more amenable to building on other platforms.)
+
 ### Tool chain and dependencies
 
 When you run autogen.sh, it may complain of missing packages.
