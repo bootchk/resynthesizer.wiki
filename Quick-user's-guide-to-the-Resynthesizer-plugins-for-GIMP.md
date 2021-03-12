@@ -40,9 +40,19 @@ Somewhat similar to Render>Texture.  Fills with an irregular pattern from anothe
 
 ### Map>Resynthesize...   
 
-A control panel.  The hardest to understand, but the most powerful.  Displays every control of the Resynthesizer engine.  Here, you can experiment with other uses of the algorithm.  The other plugins are simplified, special uses of this plugin.
+A control panel.  The hardest to understand, but the most powerful.  Displays every control of the Resynthesizer engine.  Here, you can experiment with other uses of the algorithm.  
 
-One obscure use of the control panel is to make seamlessly tileable tiles.  If you tile the plane with such tiles, you can still see that there are rows and columns, but there is no hard edge between the tiles.  (Future: make this use another plugin.)
+To use the control panel, you usually:
+
+* first create other layers and select areas in them,
+* start the control panel, 
+* choose those layers in the control panel, 
+* choose other parameters, 
+* finally choose OK to submit to the engine.
+
+But you must know specific steps to get one of the many effects.  That's what the other plugins do automatically, they "know" the steps. The other plugins can all be replicated by specific steps using the control panel plugin.  
+
+One obscure use of the control panel is to make seamlessly tileable tiles.  If you tile the plane with such tiles, you can still see that there are rows and columns, but there are no hard edge between the tiles.  (Future: make this use another plugin.)
 
 ## Notes about the suite
 
