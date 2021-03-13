@@ -31,6 +31,10 @@ The resynthesizer engine plugin is linked with the GIMP library, libgimp, but th
 
 ### Python dependencies
 
+The resynthesizer Python plugins use Python 2, which is obsolete since January 2020.
+
 The resynthesizer Python plugins use GimpFu (also called PyGimp) i.e. the Python module "gimpfu."  That is, they "from gimpfu import *."
 
 The resynthesizer Python plugins also import some Python standard modules, but no other modules that are not standard.
+
+The GimpFu module is a feature of GIMP v2.  The gimp.org has no plans to support it in GIMP v3.  But there is a third party effort to support it as a third-party plugin (see https://github.com/bootchk/GimpFu-v3.git). For now, the future "deprecations" branch has Python plugins that use Python 3 and the third-party GimpFu.
