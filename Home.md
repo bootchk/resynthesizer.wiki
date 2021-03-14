@@ -8,6 +8,8 @@
 
 [Developer's guide to the Resynthesizer code and dependencies](https://github.com/bootchk/resynthesizer/wiki/Developer's-guide-to-the-Resynthesizer-code-and-dependencies)
 
+[The-branches of the repository](https://github.com/bootchk/resynthesizer/wiki/The-branches-of-the-repository)
+
 [Removing Installing Upgrading versions of the plugins](https://github.com/bootchk/resynthesizer/wiki/Removing-Installing-Upgrading-versions-of-the-plugins)
 
 [About the algorithm](https://github.com/bootchk/resynthesizer/wiki/About-the-algorithm)
