@@ -1,6 +1,6 @@
 
 
-The suite of plugins do seemingly unrelated things.
+The plugins in the suite do seemingly unrelated things.
 
 The suite provides these menu items in the GIMP menus:
 
@@ -50,7 +50,7 @@ To use the control panel, you usually:
 * choose other parameters, 
 * finally choose OK to submit to the engine.
 
-But you must know specific steps to get one of the many effects.  That's what the other plugins do automatically, they "know" the steps. The other plugins can all be replicated by specific steps using the control panel plugin.  
+But you must know specific steps to get one of the many effects.  That's what the other plugins do automatically, they "know" the steps. The other plugins can all be replicated by specific steps using the control panel plugin.
 
 One obscure use of the control panel is to make seamlessly tileable tiles.  If you tile the plane with such tiles, you can still see that there are rows and columns, but there are no hard edge between the tiles.  (Future: make this use another plugin.)
 
