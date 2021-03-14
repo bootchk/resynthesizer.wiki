@@ -4,6 +4,8 @@
 
 [Build Resynthesizer from source](https://github.com/bootchk/resynthesizer/wiki/Build-Resynthesizer-from-source)
 
+[Install Resynthesizer from a package manager](https://github.com/bootchk/resynthesizer/wiki/Install-Resynthesizer-from-a-package-manager)
+
 [Developer's guide to the Resynthesizer code and dependencies](https://github.com/bootchk/resynthesizer/wiki/Developer's-guide-to-the-Resynthesizer-code-and-dependencies)
 
 [Removing Installing Upgrading versions of the plugins](https://github.com/bootchk/resynthesizer/wiki/Removing-Installing-Upgrading-versions-of-the-plugins)
