@@ -8,6 +8,8 @@
 
 [Removing Installing Upgrading versions of the plugins](https://github.com/bootchk/resynthesizer/wiki/Removing-Installing-Upgrading-versions-of-the-plugins)
 
+[About the algorithm](https://github.com/bootchk/resynthesizer/wiki/About-the-algorithm)
+
 [Links to papers/pages about the resynthesizer algorithm](https://github.com/bootchk/resynthesizer/wiki/Links-to-papers-about-the-algorithm)
 
 
