@@ -52,9 +52,23 @@ There are other patch matching algorithms. One starts by completely filling in t
 
 You may also be interested in 'bidirectional similarity', which uses patch matching (and supplements it.)
 
-### More about the algorithm
+### The algorithm's quality of result
 
 The algorithm might be better than other algorithms because it uses two kinds of patches: shotgun and regular patches.  The shotgun kind of patch is more complicated to implement, but might give better results in the early stages of the algorithm, and the overall result might depend on the quality of the early results.
 
 The algorithm also implements several kinds of ordering or direction for the "random" search.  For example it can fill in the target from the outside in, still randomly, but not totally randomly.  A user can often choose a direction that gives better apparent results.
+
+### The algorithm versus the plugins
+
+The plugins use the algorithm (built as a library) but the plugins specialize the use of the algorithm i.e. choose parameters of the algorithm, especially the target and corpus.
+Most plugins take one image and separate it into an appropriate target and corpus image, based on the selection or other criteria.
+For example, the "Heal Selection" plugin creates the target as the selection, and creates the corpus from a frisket around the selection.
+
+### Colors
+
+The algorithm does not create any new colors.  It does change the color for pixels in the target.  But all colors come from pixels in the corpus.  Other algorithms may fabricate new colors, similar to dithering.  Another way of saying it is, if the image used indexed colors, the the color map and count of distinct colors is not changed by the algorithm.
+
+### Color model
+
+The algorithm uses 8-bit RGB color model.  It might work better with another color model such as HSV or HSL.
 
