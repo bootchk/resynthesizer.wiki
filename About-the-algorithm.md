@@ -24,7 +24,7 @@ In subsequent passes, the target is already filled in, but with imperfect result
 
 The algorithm uses a search heuristic: a new best match for a pixel is often found (in the corpus) at the opposite offset from a pixel (in the target) to a neighbor (in the target) pixel's best match (in the corpus.)
 
-The algorithm is adaptive: it quits when improvement from pass to pass diminishes below a threshold.  Also, on any particular patch matching search, the algorithm quits when it finds a match whose quality is below a threshold.
+The algorithm is adaptive: it quits when improvement from pass to pass diminishes below a threshold.  Also, on any particular patch matching search, the algorithm stops searching when it finds a match whose quality is below a threshold.
 
 For most uses, the algorithm is "search and replace".  That is, after every search, it replaces a pixel in the target with the middle pixel of the best match in the corpus.  So in subsequent passes, a searchee patch might be different than earlier passes.  
 
