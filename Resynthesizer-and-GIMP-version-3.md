@@ -21,4 +21,8 @@ For Resynthesizer Python plugins, one of the following will occur:
 * rewrite to use PyGObject introspection
 * rewrite in ScriptFu (which does not use introspection)
 
+Currently, the deprecations branch uses the first option, and seems to work fine.
+Although rewriting the plugins is an option, for now it seems easier to maintain GimpFu.
+And keeping GimpFu around helps other existing GIMP Python plugins.
+
 
