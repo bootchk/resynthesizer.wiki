@@ -11,6 +11,14 @@ A fourth party is a "distributor", such as Debian or Canonical (Ubuntu) or anoth
 
 Increasingly, a fourth party may also be a "bundler".  They bundle individual applications with the desktop and other libraries an app depends on.  The notion of "bundling" originates on Mac operating systems.  Bundling systems for Linux include flatpak, snap, and appImage.
 
+### Recent developments
+
+Formerly, there were more places to get the GIMP app and the Resynthesizer.
+
+Increasingly, it is more difficult to build GIMP and the Resynthesizer on any platform because of difficulties with unsupported Python 2 and Gtk2.
+
+Also, there are new developments in packaging: bundling applications with their dependencies, e.g. flatpak. The GIMP organization favors flatpak for distributing on Linux.
+
 ## Linux
 
 ### Flatpak
@@ -37,7 +45,7 @@ In this case, the first party (gimp.org) maintains the GIMP flatpak, and a fourt
 
 ### Official distribution packages
 
-Formerly, some fourth party distributors such as Debian packaged a bundle of third party plugins for GIMP, for example in the package "gimp-plugin-registry".  That package usually included the resynthesizer.
+Formerly, some fourth party distributors such as Debian packaged a bundle of third party plugins for GIMP, for example in the package "gimp-plugin-registry".  That package usually included the resynthesizer along with other popular plugins.
 
 Formerly, some distributions packaged Python 2 for GIMP in a package "gimp-python."
 
@@ -53,9 +61,22 @@ Some fourth party individuals still package GIMP and third-party plugins for GIM
 
 ## Windows
 
-An archive of the resynthesizer plugin for Windows may be found [here](https://github.com/pixlsus/registry.gimp.org_static/blob/master/registry.gimp.org/files/Resynthesizer_v1.0-i686.zip)
+[An archive of the resynthesizer plugin for Windows](https://github.com/pixlsus/registry.gimp.org_static/blob/master/registry.gimp.org/files/Resynthesizer_v1.0-i686.zip)
 
 ## Mac OSX
 
-(Unknown)
+[A MacPorts port of the Resynthesizer](https://ports.macports.org/port/gimp-resynthesizer/summary)
+
+## The artifacts of a build
+
+If you build the resynthesizer, you get and must install the following artifacts:
+
+* a "resynthesizer" binary executable, the engine plugin (links with the resynthesizer library and libgimp)
+* a "resynthesizer-gui" binary executable, the control panel plugin (links with Gtk2 library) (but obsolete after Resynthesizer version 3.)
+
+You must also install these artifacts that are not compiled:
+
+* eight Python files named like: plugin-<foo>.py (plugins for GIMP)
+
+All the artifacts must be installed in the usual place for GIMP plugins, usually the user specific location.
 
