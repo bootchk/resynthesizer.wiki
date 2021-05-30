@@ -9,8 +9,8 @@ The wiki is publicly editable.  You are welcome to make corrections.
 
 ### Content
 
-* advance installation instructions
-* user manual
+* advanced installation instructions
+* user's manuals
 * reference manual (how it works, how to build or change the code)
 * links to other tutorials and documents
 
