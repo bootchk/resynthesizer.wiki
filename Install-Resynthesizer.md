@@ -35,7 +35,7 @@ Steps:
 The command:
 
 ```
-flatpak list gimp
+flatpak search org.gimp.GIMP.Plugin
 ```
 
 will list all the GIMP plugins available as flatpaks.
