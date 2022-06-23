@@ -40,6 +40,15 @@ flatpak search org.gimp.GIMP.Plugin
 
 will list all the GIMP plugins available as flatpaks.
 
+You may see two versions of the Resynthesizer plugin, ending in say 3.36 or say 42.  These correspond to the Gnome Application Platform that flatpak installs when you choose to install GIMP.  You should choose the version of the Resynthesizer plugin that corresponds to the version of the Gnome Application Platform that you have installed. It has been reported that flatpak doesn't automatically choose a version of Resynthesizer that works with the already installed Gnome Application Platform. 
+
+
+```
+flatpak list
+```
+
+will list the versions of things installed already.
+
 In this case, the first party (gimp.org) maintains the GIMP flatpak, and a fourth party (certain individuals, including the maintainer of the Resynthesizer plugin) maintain the Resynthesizer flatpak.  Both of which are hosted at i.e. downloadable from, the flathub site.
 
 
