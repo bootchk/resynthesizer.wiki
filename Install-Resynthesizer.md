@@ -40,6 +40,10 @@ flatpak search org.gimp.GIMP.Plugin
 
 will list all the GIMP plugins available as flatpaks.
 
+To install the Resynthesizer plugin use the following command:
+
+```flatpak install org.gimp.GIMP.Plugin.Resynthesizer org.gimp.GIMP.Plugin.LiquidRescale org.gimp.GIMP.Plugin.Lensfun org.gimp.GIMP.Plugin.GMic org.gimp.GIMP.Plugin.Fourier org.gimp.GIMP.Plugin.FocusBlur org.gimp.GIMP.Plugin.BIMP```
+
 You may see two versions of the Resynthesizer plugin, ending in say 3.36 or say 42.  These correspond to the Gnome Application Platform that flatpak installs when you choose to install GIMP.  You should choose the version of the Resynthesizer plugin that corresponds to the version of the Gnome Application Platform that you have installed. It has been reported that flatpak doesn't automatically choose a version of Resynthesizer that works with the already installed Gnome Application Platform. 
 
 
