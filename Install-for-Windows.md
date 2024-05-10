@@ -1,12 +1,12 @@
 Here's a step by step to install on Windows without building from source.*
 
-1.   Find your user plugins folder in Gimp.
-  a.    Open Gimp and go to Edit > Preferences.
-  b.   Scroll down in left pane and click the almost impossible to click dot/+ sign next to Folders, to expand the Folders section.
-  c.   Click Plug-ins
-  d.   Click the one that starts C:\Users...
-  e.   Click the second icon at top-right whose tooltip is "Show file location in the file manager".
-  f.   Close Gimp.
+## 1 Find your user plugins folder in Gimp.
+1a.   Open Gimp and go to Edit > Preferences.
+1b.   Scroll down in left pane and click the almost impossible to click dot/+ sign next to Folders, to expand the Folders section.
+1c.   Click Plug-ins
+1d.   Click the one that starts C:\Users...
+1e.   Click the second icon at top-right whose tooltip is "Show file location in the file manager".
+1f.   Close Gimp.
 
 2. Download the latest release, the zip file version - on the project main page look for Releases at right.
 2a. In the zip file find the PluginScripts folder
