@@ -8,19 +8,20 @@ Here's a step by step to install on Windows without building from source.*
 5.   Click the second icon at top-right whose tooltip is "Show file location in the file manager".
 6.   Close Gimp.
 
-2. Download the latest release, the zip file version - on the project main page look for Releases at right.
-2a. In the zip file find the PluginScripts folder
-2b. Copy all the .py files from this to your plugins folder
-2c. You can throw away the zip file now, we don't need anything else in the downloaded zip file.
+## Download the latest release, the zip file version - on the project main page look for Releases at right.
+1. In the zip file find the PluginScripts folder
+2. Copy all the .py files from this to your plugins folder
+3. You can throw away the zip file now, we don't need anything else in the downloaded zip file.
 
-3. Download a build for Windows of the resynthesizer software
-3a. Visit https://www.gimp-forum.net/Thread-Resynthisizer-Heal-Selection-Runtime-Error?pid=12687#pid12687
-3b. At the bottom of the discussion are some zip files to download, download the first of the 3.
-3c. Open it
-3d. Copy the 2 .exe files (resynthesizer.exe and resynthesizer-gui.exe) to that same plugins folder of yours.
-3e. Done! You can delete this zip file too.
+## Download a build for Windows of the resynthesizer software
+1. Visit https://www.gimp-forum.net/Thread-Resynthisizer-Heal-Selection-Runtime-Error?pid=12687#pid12687
+2. At the bottom of the discussion are some zip files to download, download the first of the 3.
+3. Open it
+4. Copy the 2 .exe files (resynthesizer.exe and resynthesizer-gui.exe) to that same plugins folder of yours.
+5. Done! You can delete this zip file too.
 
-4. Open Gimp to complete the installation. Heal selection... is now in the Enhance section of the Filters menu.
+## Open Gimp to complete the installation.
+Heal selection... is now in the Enhance section of the Filters menu.
 
 
 
