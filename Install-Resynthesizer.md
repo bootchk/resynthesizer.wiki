@@ -46,6 +46,7 @@ To install the Resynthesizer plugin use the following command:
 
 You may see two versions of the Resynthesizer plugin, ending in say 3.36 or say 42.  These correspond to the Gnome Application Platform that flatpak installs when you choose to install GIMP.  You should choose the version of the Resynthesizer plugin that corresponds to the version of the Gnome Application Platform that you have installed. It has been reported that flatpak doesn't automatically choose a version of Resynthesizer that works with the already installed Gnome Application Platform. 
 
+Note: if you install through flatpak, it may be necessary to point GIMP to the newly installed plugins locations, so it knows where to load them from. In GIMP: Edit - Preferences - Folders - Plugins and use a plus sign to add plugin folders of newly installed flatpaks.
 
 ```
 flatpak list
