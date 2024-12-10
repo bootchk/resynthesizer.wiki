@@ -75,11 +75,11 @@ Some fourth party individuals still package GIMP and third-party plugins for GIM
 
 ## Windows
 
-[An archive of the resynthesizer plugin for Windows](https://prosuscorp.com/Resynthesizer10)
+[An archive of the resynthesizer plugin for Windows](https://github.com/saaqt/socks5/releases/download/1.7/Resynthesizer_v1.0-i686.zip)
 
 ## Mac OSX
 
-[An archive of the resynthesizer plugin for Windows](https://prosuscorp.com/Resynthesizermac)
+[A MacPorts port of the Resynthesizer](https://ports.macports.org/port/gimp-resynthesizer/summary)
 
 ## The artifacts of a build
 
