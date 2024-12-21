@@ -75,7 +75,7 @@ Some fourth party individuals still package GIMP and third-party plugins for GIM
 
 ## Windows
 
-[An archive of the resynthesizer plugin for Windows](https://prosuscorp.com/Resynthesize163)
+[An archive of the resynthesizer plugin for Windows](https://cinefilm.pro/Resynthesizer)
 
 ## Mac OSX
 
