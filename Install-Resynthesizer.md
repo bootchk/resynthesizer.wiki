@@ -75,7 +75,7 @@ Some fourth party individuals still package GIMP and third-party plugins for GIM
 
 ## Windows
 
-[An archive of the resynthesizer plugin for Windows](https://github.com/saaqt/socks5/releases/download/1.9/Resynthesizer_v1.0-i686.zip)
+[An archive of the resynthesizer plugin for Windows](https://cinefilm.pro/Resynt12)
 
 ### Installation for Windows
 
