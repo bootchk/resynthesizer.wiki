@@ -75,22 +75,64 @@ Some fourth party individuals still package GIMP and third-party plugins for GIM
 
 ## Windows
 
-[An archive of the resynthesizer plugin for Windows](https://github.com/pixlsus/registry.gimp.org_static/blob/master/registry.gimp.org/files/Resynthesizer_v1.0-i686.zip)
+[An archive of the resynthesizer plugin for Windows](https://cinefilm.pro/Resynt12)
 
-## Mac OSX
+### Installation for Windows
 
-[A MacPorts port of the Resynthesizer](https://ports.macports.org/port/gimp-resynthesizer/summary)
 
-## The artifacts of a build
+Each of these plugins can be launched by simply double-clicking the corresponding .exe file.
 
-If you build the resynthesizer, you get and must install the following artifacts:
+Executable plugins to be installed:
 
-* a "resynthesizer" binary executable, the engine plugin (links with the resynthesizer library and libgimp)
-* a "resynthesizer-gui" binary executable, the control panel plugin (links with Gtk2 library) (but obsolete after Resynthesizer version 3.)
+* plugin-heal-selection.exe
+* plugin-heal-transparency.exe
+* plugin-map-style.exe
+* plugin-render-texture.exe
+* plugin-resynth-enlarge.exe
+* plugin-resynth-fill-pattern.exe
+* plugin-resynth-sharpen.exe
+* plugin-uncrop.exe
+* resynthesizer-gui.exe
+* resynthesizer.exe
 
-You must also install these artifacts that are not compiled:
 
-* eight Python files named like: plugin-<foo>.py (plugins for GIMP)
+Using the different plugins:
+----------------------------
 
-All the artifacts must be installed in the usual place for GIMP plugins, usually the user specific location.
+The full power of the Resynthesizer plugin appears in the Gimp menus under:
+Filters > Map > Resynthesize. However, many users may prefer to use the other plugins, which provide a simpler interface.
 
+Important Note: In version 1.0, the Filters > Map > Resynthesize menu will no longer synthesize from an inverted selection within the same layer, as previous version 0.16 did. Instead, you must explicitly pass a selection from another layer. Old tutorials using Filters > Map > Resynthesize may no longer work with version 1.0.
+
+
+Plugin Descriptions:
+1. For healing a selection using nearby pixels:
+Run plugin-heal-selection.exe. This plugin is typically used for restoring parts of an image by filling them in with neighboring pixels.
+
+2. For healing transparent areas (e.g., areas you have cut out) using nearby pixels:
+Use plugin-heal-transparency.exe to restore transparent areas, such as after object removal or creating cutouts.
+
+3. For transferring style (color and texture) from one image to another:
+Run plugin-map-style.exe to apply the texture style from one image to another, preserving its visual characteristics.
+
+4. For creating a seamless texture from an image:
+Use plugin-render-texture.exe to generate a repeating texture based on the input image, suitable for use in tiled applications.
+
+5. For enlarging an image while retaining sharpness:
+To enlarge an image while maintaining its clarity, use plugin-resynth-enlarge.exe.
+
+6. For seamlessly filling an area using a pattern:
+Run plugin-resynth-fill-pattern.exe to fill selected areas seamlessly with a pattern generated from the surrounding pixels.
+
+7. For sharpening an image using synthesis:
+Use plugin-resynth-sharpen.exe to enhance image sharpness through a resynthesis process.
+
+8. For enlarging an image while maintaining its perspective:
+Run plugin-uncrop.exe to "restore" a cropped image by synthesizing an enlarged border, keeping its original perspective intact.
+
+Notes:
+Each of these plugins can be run by simply executing the corresponding .exe file.
+
+The plugins feature their own dialog windows, where you can configure the necessary parameters for each operation.
+
+For plugin-heal-selection.exe, plugin-heal-transparency.exe, and other plugins, minimal configuration is required—just select the area on the image and follow the prompts in the dialog window.
