@@ -19,10 +19,10 @@ Starting with version 3 of the Resynthesizer, all plugins are installed:
 
 For example, on Linux:
 
-`
+```
 ~/.config/GIMP/3.0/plug-ins/plug-in-heal-selection/plug-in-heal-selection.scm
 ~/.config/GIMP/3.0/plug-ins/resynthesizer/resynthesizer
-`
+```
 
 In the example, note this is for a particular user, installed to their "home" directory.
 Each plugin is in a separate subdirectory of /plug-ins.
