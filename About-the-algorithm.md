@@ -22,6 +22,8 @@ In subsequent passes, the target is already filled in, but with imperfect result
 
 ### The algorithm as search
 
+The algorithm is a search in the corpus for the best matching patch for a patch in the target.
+
 The algorithm uses a search heuristic: a new best match for a pixel is often found (in the corpus) at the opposite offset from a pixel (in the target) to a neighbor (in the target) pixel's best match (in the corpus.)
 
 The algorithm is adaptive: it quits when improvement from pass to pass diminishes below a threshold.  Also, on any particular patch matching search, the algorithm stops searching when it finds a match whose quality is below a threshold.
@@ -66,9 +68,45 @@ For example, the "Heal Selection" plugin creates the target as the selection, an
 
 ### Colors
 
-The algorithm does not create any new colors.  It does change the color for pixels in the target.  But all colors come from pixels in the corpus.  Other algorithms may fabricate new colors, similar to dithering.  Another way of saying it is, if the image used indexed colors, the the color map and count of distinct colors is not changed by the algorithm.
+The algorithm does not create any new colors.  It does change the color for pixels in the target.  But all colors come from pixels in the corpus.  Other algorithms may fabricate new colors, similar to dithering.
+Another way of saying it is, if the image were to use 8-bit indexed colors, 
+then the color map and count of distinct colors is not changed by the algorithm.
+But also read about encoding and accuracy.
 
-### Color model
+### Encoding/bit-depth and accuracy
 
-The algorithm uses 8-bit RGB color model.  It might work better with another color model such as HSV or HSL.
+Internally, the algorithm uses 8-bit encoding i.e. depth.
+This reduces the memory required, and increases the speed.
 
+Images of higher bit-depth are copied and converted to 8-bit depth before being passed to the algorithm.
+
+The original images retain their encoding.
+But the algorithm writes back colors of lower-bit depth to the target area of the images.
+This means a loss of accuracy in the target area, since the low-order bits will be fabricated as zeroes.
+The target can be a portion of the result image (the selection) or the entire result image.
+
+*You should not use Resynthesizer plugins when you want to retain accuracy, say for scientific uses.*
+The Resynthesizer plugins "doctor" images artificially, in the pejorative sense.
+
+An enhancement to the Resynthesizer would be to write back the exact colors from the corpus
+(retaining all bits of accuracy)
+into the target area of the target image,
+based on the coordinates of the best matching pixel in the corpus.
+But the Resynthesizer does not now do that.
+This enhancement would not alter the fact that the Resynthesizer "doctors" an image artificially.
+
+### Indexed Images
+
+Since Resynthesizer v3, the plugins will work on images of mode "Indexed" i.e. using a palette.
+The results may not be what you would expect,
+except for palettes where the order of colors in the palette is perceptual.
+For example, for a grayscale or monotone palette.
+In other words, nearby colors in the palette must be perceptually similar.
+
+In Resynthesizer v2, you could not even invoke the plugins on an image of mode Indexed.
+
+When the order of colors in the palette is *not* perceptual,
+for example for an image with a mix of red, green, blue colors,
+you should convert an image of mode Indexed to mode RGB,
+use the Resynthesizer,
+then convert back to mode Indexed.
