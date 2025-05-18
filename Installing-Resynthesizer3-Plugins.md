@@ -1,15 +1,15 @@
 # About
 
 These are technical details.
-Most users should not care, since an installer app will take care of installation.
+Most users should not care, since a build, or an installer app, will perform installation.
 
 This is for version 3 of the Resynthesizer and version 3 of the GIMP application.
 
-# Installing Plugins Manually
-
 Read this section when:
 * you built Resynthesizer yourself and want to check the installation,
-* or you downloaded the plugins yourself and want to know how to install them.
+* or you downloaded the plugins yourself and want to install them by hand
+
+# Installing Plugins Manually
 
 Starting with version 3 of the Resynthesizer, all plugins are installed:
 
@@ -30,36 +30,47 @@ One plugin has suffix .scm and is a human readable script, but the file has perm
 The other plugin is a binary, i.e. executable (with suffix .exe on some platforms.)
 This is not a complete example!
 
+Again note that the most useful plugin "Heal Selection" cannot be installed by itself,
+but requires the installation of the "engine" plugin.
+
 # Technical Specification
 
 The definitive spec is the meson.build files in the repository.
 They are formal scripts that define how to install the Resynthesizer plugins.
 When the installation process changes, so do the meson.build files.
 
-The Resynthesizer project only supports the Meson build system.
-The Meson build system works on all major platforms: Linux, Windows, and MacOS.
-
 The meson.build files install Resynthesizer plugins according to rules that the GIMP project dictates.
 
-# What Plugins are Ready
+The meson build system is available on all the major platforms.
+The compile step usually works.
+The install step *might* work on all platforms,
+but usually other build tools, such as MinGW on Windows, and MacPorts on MacOS,
+are needed for proper build and installation.
 
-As of this writing, some (not all) of the Resynthesizer plugins
-(that were in version 2) are ready for GIMP version 3.
-They are in "beta" state, ready for testing but subject to change.
+# What Plugins are in Resynthesizer 3
 
-Work porting them is not complete!
-These details may yet change, until we make a tagged release!
-In particular, "resynthesizer" might be renamed to "plug-in-resynthesizer3".
-Also, more plugins may be ported, some may be dropped, and some may be added.
+These are the Resynthesizer plugins for GIMP version 3:
 
 ```
-resynthesizer (.exe, the "engine" plugin)
-plug-in-resynth-controls.scm (the Filters>Map>Resynthesizer... plugin, the full "control panel")
-plug-in-heal-selection.scm
-plug-in-heal-transparency.scm
-plug-in-heal-map-style.scm
-plug-in-heal-render-texture.scm
+file name                         GIMP menu item
+
+resynthesizer                    no menu item, an .exe, the "engine" plugin)
+plug-in-resynth-controls.scm     Filters>Map>Resynthesizer... , the full "control panel"
+plug-in-heal-selection.scm       Filters>Enhance>Heal Selection...
+plug-in-heal-transparency.scm    Filters>Enhance>Heal Transparency...
+plug-in-map-style.scm            Filters>Map>Style...
+plug-in-render-texture.scm       Filters>Render>Texture...
+plug-in-resynth-fill-pattern.scm Image>Edit>Fill with Pattern Seamless...
 ```
+
+These plugins from Resynthesizer 2 are obsolete in Resynthesizer 3:
+```
+Filters>Enhance>Sharpen by Synthesis...
+Filters>Enhance>Enlarge and Sharpen by Synthesis...
+```
+(I dropped them because most people don't use them,
+and there are better alternatives.  
+They are still in the repo, but need porting.)
 
 # More Information
 
@@ -76,7 +87,7 @@ Any "new style" Scheme plugins are:
 * are independently interpreted (rather than served by the extension-script-fu process, itself a plugin.)
 * have improved GUI, i.e. dialogs
 
-Note the Resynthesizer plugins of version 2 were in Python but now they are in Scheme.
+The Resynthesizer plugins of version 2 were in Python but now they are in Scheme.
 
 # Differences From Resynthesizer version 2
 
