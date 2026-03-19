@@ -73,10 +73,6 @@ Some fourth party individuals still package GIMP and third-party plugins for GIM
 
 (Unknown whether there functioning bundles of GIMP with the Resynthesizer for snap and appImage.)
 
-## Windows
-
-[An archive of the resynthesizer plugin for Windows](https://github.com/pixlsus/registry.gimp.org_static/blob/master/registry.gimp.org/files/Resynthesizer_v1.0-i686.zip)
-
 ## Mac OSX
 
 [A MacPorts port of the Resynthesizer](https://ports.macports.org/port/gimp-resynthesizer/summary)
