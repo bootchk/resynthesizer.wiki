@@ -1,16 +1,39 @@
+To build, you must have installed: a compiler, the meson build system, git, and the GIMP library.
+See below "Dependencies".
+
+Then you download the git repo and command meson to build and install.
+
 ## The build system
 
-The build system for v3 is the meson build system.
+The build system for version 3 (the git branch named "resynthesizer3") is the meson build system.
+(The build system on the master branch, for GIMP 2, was automake.
+The GIMP project also builds with meson.)
 
-(The build system on the master branch for GIMP 2 was automake.)
+## Building on Linux
 
-### Building on Linux
-
-To build and install a clean distribution to the shared GIMP directories.
+This tells how to build and install the Resynthesizer suite of plugins to the shared GIMP directories.
 The build is ordinary, following common meson tutorials...
 
-Clone the repo.  Change directory to the top of the repo.
-Run in a terminal/shell:
+Examples here are commands that you run in a terminal/shell:
+
+Clone the repo:
+
+```
+git clone https://github.com/bootchk/resynthesizer.git
+```
+
+Change directory to the top of the repo:
+```
+cd resynthesizer
+```
+
+Checkout the "resynthesizer3" branch:
+
+```
+git checkout resynthesizer3
+```
+
+Build and install:
 
 ```
 meson setup resynthesizerBuild
@@ -19,20 +42,25 @@ meson compile --verbose -j 12
 meson install
 ```
 
-**Attention Ubuntu Users!** On Ubuntu, the default installation path is `/usr/local/lib/gimp/2.0/plug-ins` and you may need to add it manually. To do so, open GIMP and access **Edit**>**Preferences**>**Folders**>**Plugins**>`/usr/local/lib/gimp/2.0/plug-ins` to include the plugin path.
+After you have installed, you can delete the downloaded directory of the repo, including the build directory inside it.
 
-### Building on other platforms
+**Attention Ubuntu Users!** On Ubuntu, the default installation path is `/usr/local/lib/gimp/3.0/plug-ins` 
+and you may need to direct GIMP to look there.
+To do so, open GIMP and choose **Edit**>**Preferences**>**Folders**>**Plugins**>
+Add an entry `/usr/local/lib/gimp/2.0/plug-ins`.
+
+## Building on other platforms
 
 There are no instructions here, nor build scripts in the repository, to build for Windows or Mac OSX.
 
 The meson build system will run on those platforms.
-But Resynthesizer is not stand alone, but has dependencies.
-Building the dependencies on other platforms can be a problem.
+But Resynthesizer depends on the GIMP library.
+You also need to install or build the dependencies on other platforms.
 
 Github supports building and releasing packages for  these platforms.
 I myself can't do that until I learn more about Github,
 and until there is a runner image that has libgimp-3.0-dev installed.
-I don't want to build GIMP in my Github job just to be able to build the Resynthesizer.
+I don't want to build GIMP in my Github CI job just to be able to build the Resynthesizer.
 
 ## Dependencies
 ### Tool chain and dependencies
